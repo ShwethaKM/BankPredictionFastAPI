@@ -1,0 +1,29 @@
+artifact_path: file:D:/data_science/PythonDataScienceHandbook-master/PythonDataScienceHandbook-master/notebooks/fast_api_bank_prediction/mlruns/1/models/m-b1018ec853d548989572582e12b3ddaa/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - imblearn.pipeline.Pipeline
+    - numpy.dtype
+    - src.preprocessing.BankAdditionalPreprocessor
+    - imblearn.over_sampling._smote.base.SMOTE
+    - imblearn.over_sampling._smote.base.SMOTENC
+    - scipy.sparse._csr.csr_matrix
+mlflow_version: 3.18.0
+model_id: m-b1018ec853d548989572582e12b3ddaa
+model_size_bytes: 351598
+model_uuid: m-b1018ec853d548989572582e12b3ddaa
+prompts: null
+run_id: 1fe3bd799f9a4aacb1928a5b9f711f91
+utc_time_created: '2026-12-05 05:20:34.959961'

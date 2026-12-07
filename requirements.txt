@@ -1,0 +1,30 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+joblib
+fastapi
+uvicorn[standard]
+pydantic
+pyyaml
+mlflow
+pytest
+httpx
+xgboost
+lightgbm
+fastapi
+dvc
+
+# Data Validation & Model Monitoring
+pandera
+great-expectations
+evidently
+
+# Database & Workflow Orchestration
+#sqlalchemy
+#psycopg2-binary
+#apache-airflow
+
+pytest
