@@ -23,8 +23,6 @@ def predict(customer: Customer):
         customer_data = pd.DataFrame([customer.model_dump(by_alias=True)])
         prediction,probability = predict_new_customer(customer_data)
         probability = float(probability)
-        #float(model.predict_proba(customer_data)[0, 1])
-        # Illustrative threshold only.
         threshold = 0.30
         prediction = int(probability >= threshold)
         return {
