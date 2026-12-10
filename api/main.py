@@ -10,8 +10,19 @@ import joblib
 from api.schemas import Customer
 from src.predict import predict_new_customer
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+MODEL_DIR = PROJECT_ROOT / "models"
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
+MODEL_PATH = MODEL_DIR / "bank_marketing_pipeline.joblib"
+
 app = FastAPI(title="Bank Marketing Prediction API")
-model = joblib.load(Path("models/bank_marketing_pipeline.joblib")) # you need to store the model in models folder
+model = joblib.load(MODEL_PATH) # you need to store the model in models folder
+
+@app.get("/")
+def home():
+    return {
+        "message": "Welcome to Bank Marketing Prediction API"
+    }
 
 @app.get("/health")
 def health():

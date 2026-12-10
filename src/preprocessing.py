@@ -83,7 +83,6 @@ class BankAdditionalPreprocessor(BaseEstimator, TransformerMixin):
 
 
 # Build complete pipeline
-
 def build_pipeline(X_train):
 
     # Numerical pipeline
